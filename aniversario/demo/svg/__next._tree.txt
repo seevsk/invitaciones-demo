@@ -1,0 +1,10 @@
+:HL["/invitaciones-demo/aniversario/_next/static/chunks/23b2viy7sqaiu.css","style"]
+:HL["/invitaciones-demo/aniversario/_next/static/chunks/1903ab_sbzijf.css","style"]
+:HL["/invitaciones-demo/aniversario/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/aniversario/_next/static/media/d90dd95b053d9495-s.p.3r2y_bth_sjsm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/aniversario/_next/static/media/dcfedef55b10026d-s.p.40m0sdlh8l0dz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/aniversario/_next/static/media/f87155ad9584d197-s.p.0brp6yyop-3q2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"svg","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"83G55458JF0jGUYvvZb1c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

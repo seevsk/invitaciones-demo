@@ -1,0 +1,9 @@
+:HL["/invitaciones-demo/baby-shower/_next/static/chunks/1h6d83nkb5jra.css","style"]
+:HL["/invitaciones-demo/baby-shower/_next/static/chunks/1903ab_sbzijf.css","style"]
+:HL["/invitaciones-demo/baby-shower/_next/static/media/29e2a75af8e45044-s.p.2kjei9psvcorz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/baby-shower/_next/static/media/61715dc81dd9b4e8-s.p.0ez3bnoxb63ra.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/baby-shower/_next/static/media/78e2298f76913498-s.p.0gin8g154xalb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"fotos","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"ZCX-4b-6v8tTHGbdWzrVw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

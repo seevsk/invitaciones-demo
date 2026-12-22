@@ -1,0 +1,5 @@
+:HL["/invitaciones-demo/gala-vino/_next/static/chunks/16azsdn1_41w-.css","style"]
+:HL["/invitaciones-demo/gala-vino/_next/static/chunks/1903ab_sbzijf.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"vdUg4126sZwvpq9Fn8Tv7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

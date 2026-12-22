@@ -1,0 +1,5 @@
+:HL["/invitaciones-demo/baby-shower/_next/static/chunks/1h6d83nkb5jra.css","style"]
+:HL["/invitaciones-demo/baby-shower/_next/static/chunks/1903ab_sbzijf.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"ZCX-4b-6v8tTHGbdWzrVw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

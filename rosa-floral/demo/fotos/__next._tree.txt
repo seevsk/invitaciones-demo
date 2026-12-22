@@ -1,0 +1,10 @@
+:HL["/invitaciones-demo/rosa-floral/_next/static/chunks/1o71le_vn1s45.css","style"]
+:HL["/invitaciones-demo/rosa-floral/_next/static/chunks/1903ab_sbzijf.css","style"]
+:HL["/invitaciones-demo/rosa-floral/_next/static/media/42b34334b62e1e5a-s.p.3rqg0w444aekk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/rosa-floral/_next/static/media/702106fa08cfb74e-s.p.1iap2soi8s-8q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/rosa-floral/_next/static/media/dbdb86c98f66d611-s.p.1bi-nadzrgu9y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/rosa-floral/demo/hero-1200.webp","image",{"imageSrcSet":"/invitaciones-demo/rosa-floral/demo/hero-480.webp 480w, /invitaciones-demo/rosa-floral/demo/hero-800.webp 800w, /invitaciones-demo/rosa-floral/demo/hero-1080.webp 1080w, /invitaciones-demo/rosa-floral/demo/hero-1200.webp 1200w, /invitaciones-demo/rosa-floral/demo/hero-1600.webp 1600w, /invitaciones-demo/rosa-floral/demo/hero-1788.webp 1788w","imageSizes":"(max-width: 767px) 92vw, 440px","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"fotos","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"WHro4vAcGie2QZpb5q4Hk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

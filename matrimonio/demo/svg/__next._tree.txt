@@ -1,0 +1,10 @@
+:HL["/invitaciones-demo/matrimonio/_next/static/chunks/2o125gkx9gpb0.css","style"]
+:HL["/invitaciones-demo/matrimonio/_next/static/chunks/1903ab_sbzijf.css","style"]
+:HL["/invitaciones-demo/matrimonio/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/matrimonio/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/matrimonio/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/matrimonio/_next/static/media/f87155ad9584d197-s.p.0brp6yyop-3q2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"svg","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"demo","h":96,"c":"$Q2"}]]
+0:{"b":"KRJkF7BVfmKfkX5xL1BTS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

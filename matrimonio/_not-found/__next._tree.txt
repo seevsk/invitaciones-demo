@@ -1,0 +1,5 @@
+:HL["/invitaciones-demo/matrimonio/_next/static/chunks/2o125gkx9gpb0.css","style"]
+:HL["/invitaciones-demo/matrimonio/_next/static/chunks/1903ab_sbzijf.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"KRJkF7BVfmKfkX5xL1BTS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

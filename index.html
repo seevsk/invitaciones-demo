@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es-PE"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitaciones digitales · Elige tu diseño</title>
+<meta name="description" content="Mira cada plantilla como la verían tus invitados, con tus fotos o solo con ilustraciones.">
+<meta property="og:title" content="Invitaciones digitales · Elige tu diseño"><meta property="og:description" content="Plantillas para cumpleaños, matrimonios, quinceañeros, bautizos y más. Pruébalas desde tu celular.">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#faf8f4;color:#26231f;font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:48px 20px 104px}
+.eyebrow{margin:0 0 12px;font:600 12.5px Poppins,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a7a5c}
+h1{margin:0 0 14px;font:600 clamp(32px,5.4vw,54px)/1.1 Poppins,system-ui,sans-serif;letter-spacing:-.025em}
+.lead{margin:0;max-width:52ch;font-size:18px;color:#5b554d}
+.tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:30px 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #d9d2c5;background:#fff;color:#26231f;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip:hover{border-color:#26231f}
+.chip[aria-pressed=true]{background:#26231f;border-color:#26231f;color:#fff}
+.hint{margin:0;font-size:14px;color:#7a736a}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.card{background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #ece6da;box-shadow:0 1px 2px rgba(38,35,31,.04);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.card[hidden]{display:none}
+.stage{position:relative;height:340px;background:linear-gradient(160deg,var(--fondo),color-mix(in srgb,var(--fondo) 70%,#fff));overflow:hidden}
+.ph{position:absolute;display:block;aspect-ratio:360/646;border:4px solid #1d1b1a;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 18px 34px -10px rgba(38,35,31,.38);transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.ph-fotos{width:41%;left:13%;top:28px}
+.ph-svg{width:41%;right:13%;top:56px}
+.card:hover .ph-fotos{transform:translateY(-6px) rotate(-1.5deg)}
+.card:hover .ph-svg{transform:translateY(-3px) rotate(1.5deg)}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -18px rgba(38,35,31,.28)}
+.info{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.ev{margin:0 0 4px;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7a736a}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--acento)}
+h2{margin:0;font:600 22px/1.25 Poppins,system-ui,sans-serif;letter-spacing:-.01em}
+.es{margin:4px 0 18px;font-size:14px;color:#6b655c}
+.btns{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.b{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 10px;border-radius:999px;font-size:14.5px;font-weight:600;text-align:center;text-decoration:none;transition:filter .2s,transform .15s,background .2s}
+.b.p{background:#26231f;color:#fff}
+.b.s{background:#fff;color:#26231f;border:1.5px solid #26231f}
+.b.p:hover{filter:brightness(1.25)}
+.b.s:hover{background:#26231f;color:#fff}
+.b:active{transform:scale(.97)}
+a:focus-visible,.chip:focus-visible{outline:3px solid #b4882e;outline-offset:3px}
+.wa{position:fixed;z-index:2147483000;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;min-height:56px;min-width:56px;justify-content:center;padding:0;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font:600 15px/1.25 Poppins,system-ui,sans-serif;box-shadow:0 8px 22px rgba(18,140,70,.42),0 2px 6px rgba(0,0,0,.18);transition:transform .2s,box-shadow .2s,background .2s}
+.wa svg{flex:none}
+.wa span{display:none;text-align:left}
+.wa span small{display:block;font:400 12px/1.2 "DM Sans",system-ui,sans-serif;opacity:.92}
+.wa:hover{background:#20bd5a;transform:translateY(-2px);box-shadow:0 12px 26px rgba(18,140,70,.5),0 2px 6px rgba(0,0,0,.18)}
+.wa:active{transform:scale(.96)}
+.wa:focus-visible{outline:3px solid #fff;outline-offset:-6px;box-shadow:0 0 0 4px #128c46,0 8px 22px rgba(18,140,70,.42)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#25d366;opacity:.45;animation:wa-pulso 2.8s ease-out 1.2s 3;z-index:-1}
+@keyframes wa-pulso{0%{transform:scale(1);opacity:.45}80%,100%{transform:scale(1.5);opacity:0}}
+.foot{margin:44px 0 0;font-size:14px;color:#7a736a;text-align:center}
+@media (min-width:768px){.wa{padding:0 22px 0 18px}.wa span{display:block}}
+@media (max-width:480px){.wrap{padding-top:32px;padding-bottom:96px}.stage{height:310px}.btns{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.wa::before{animation:none}.card:hover,.card:hover .ph{transform:none!important}}
+</style></head>
+<body><main class="wrap">
+<p class="eyebrow">Invitaciones digitales</p>
+<h1>Elige el diseño de tu invitación</h1>
+<p class="lead">Mira cada plantilla como la verían tus invitados, con tus fotos o solo con ilustraciones. Se ve mejor desde el celular.</p>
+<div class="tools"><div class="chips" role="group" aria-label="Filtrar por tipo de evento"><button type="button" class="chip" data-f="todas" aria-pressed="true">Todas</button><button type="button" class="chip" data-f="cumple" aria-pressed="false">Cumpleaños</button><button type="button" class="chip" data-f="quince" aria-pressed="false">Quinceañeros</button><button type="button" class="chip" data-f="boda" aria-pressed="false">Bodas</button><button type="button" class="chip" data-f="familia" aria-pressed="false">Familia</button><button type="button" class="chip" data-f="otros" aria-pressed="false">Otros</button></div><p class="hint">Toca una vista previa para abrir la demo</p></div>
+<section class="grid" id="lista" aria-label="Plantillas">
+<article class="card" data-cat="cumple" style="--fondo:#dfeaf1;--acento:#3f6680">
+  <div class="stage">
+    <a class="ph ph-svg" href="cumple-infantil/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/cumple-infantil-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="cumple-infantil/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/cumple-infantil-fotos.webp" width="360" height="646" alt="" decoding="async"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Cumpleaños</p>
+    <h2>Cumpleaños infantil</h2>
+    <p class="es">Colores suaves y juguetón</p>
+    <div class="btns">
+      <a class="b p" href="cumple-infantil/demo/fotos/" aria-label="Ver Cumpleaños infantil con fotos">Con fotos</a>
+      <a class="b s" href="cumple-infantil/demo/svg/" aria-label="Ver Cumpleaños infantil solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="cumple" style="--fondo:#ffd1e4;--acento:#c2185b">
+  <div class="stage">
+    <a class="ph ph-svg" href="disco-pop/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/disco-pop-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="disco-pop/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/disco-pop-fotos.webp" width="360" height="646" alt="" decoding="async"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Cumpleaños</p>
+    <h2>Disco pop</h2>
+    <p class="es">Fiesta con ticket VIP</p>
+    <div class="btns">
+      <a class="b p" href="disco-pop/demo/fotos/" aria-label="Ver Disco pop con fotos">Con fotos</a>
+      <a class="b s" href="disco-pop/demo/svg/" aria-label="Ver Disco pop solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="cumple" style="--fondo:#ead9d5;--acento:#9c5a6b">
+  <div class="stage">
+    <a class="ph ph-svg" href="rosa-floral/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/rosa-floral-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="rosa-floral/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/rosa-floral-fotos.webp" width="360" height="646" alt="" decoding="async"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Cumpleaños</p>
+    <h2>Rosa floral</h2>
+    <p class="es">Romántico, con sobre y flores</p>
+    <div class="btns">
+      <a class="b p" href="rosa-floral/demo/fotos/" aria-label="Ver Rosa floral con fotos">Con fotos</a>
+      <a class="b s" href="rosa-floral/demo/svg/" aria-label="Ver Rosa floral solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="quince" style="--fondo:#ebe2f2;--acento:#5b3a6e">
+  <div class="stage">
+    <a class="ph ph-svg" href="quinceanero/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/quinceanero-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="quinceanero/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/quinceanero-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Quinceañero</p>
+    <h2>Quinceañero lila</h2>
+    <p class="es">Elegante en tonos lila</p>
+    <div class="btns">
+      <a class="b p" href="quinceanero/demo/fotos/" aria-label="Ver Quinceañero lila con fotos">Con fotos</a>
+      <a class="b s" href="quinceanero/demo/svg/" aria-label="Ver Quinceañero lila solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="quince" style="--fondo:#e6dccd;--acento:#7a1424">
+  <div class="stage">
+    <a class="ph ph-svg" href="gala-vino/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/gala-vino-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="gala-vino/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/gala-vino-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Quinceañero</p>
+    <h2>Gala vino</h2>
+    <p class="es">Clásico, con sobre y sello</p>
+    <div class="btns">
+      <a class="b p" href="gala-vino/demo/fotos/" aria-label="Ver Gala vino con fotos">Con fotos</a>
+      <a class="b s" href="gala-vino/demo/svg/" aria-label="Ver Gala vino solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="boda" style="--fondo:#e3e7dc;--acento:#4f5f48">
+  <div class="stage">
+    <a class="ph ph-svg" href="matrimonio/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/matrimonio-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="matrimonio/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/matrimonio-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Matrimonio</p>
+    <h2>Matrimonio</h2>
+    <p class="es">Sobrio, en verde salvia</p>
+    <div class="btns">
+      <a class="b p" href="matrimonio/demo/fotos/" aria-label="Ver Matrimonio con fotos">Con fotos</a>
+      <a class="b s" href="matrimonio/demo/svg/" aria-label="Ver Matrimonio solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="boda" style="--fondo:#ece4da;--acento:#1f2a44">
+  <div class="stage">
+    <a class="ph ph-svg" href="aniversario/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/aniversario-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="aniversario/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/aniversario-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Aniversario</p>
+    <h2>Bodas de plata</h2>
+    <p class="es">Azul noche y dorado</p>
+    <div class="btns">
+      <a class="b p" href="aniversario/demo/fotos/" aria-label="Ver Bodas de plata con fotos">Con fotos</a>
+      <a class="b s" href="aniversario/demo/svg/" aria-label="Ver Bodas de plata solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="familia" style="--fondo:#e3edf4;--acento:#2f4a63">
+  <div class="stage">
+    <a class="ph ph-svg" href="bautizo/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/bautizo-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="bautizo/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/bautizo-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Bautizo</p>
+    <h2>Bautizo y comunión</h2>
+    <p class="es">Sereno, en azul claro</p>
+    <div class="btns">
+      <a class="b p" href="bautizo/demo/fotos/" aria-label="Ver Bautizo y comunión con fotos">Con fotos</a>
+      <a class="b s" href="bautizo/demo/svg/" aria-label="Ver Bautizo y comunión solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="familia" style="--fondo:#e7f3ed;--acento:#2f6b57">
+  <div class="stage">
+    <a class="ph ph-svg" href="baby-shower/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/baby-shower-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="baby-shower/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/baby-shower-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Baby shower</p>
+    <h2>Baby shower</h2>
+    <p class="es">Tierno, en verde menta</p>
+    <div class="btns">
+      <a class="b p" href="baby-shower/demo/fotos/" aria-label="Ver Baby shower con fotos">Con fotos</a>
+      <a class="b s" href="baby-shower/demo/svg/" aria-label="Ver Baby shower solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="otros" style="--fondo:#e4ebe3;--acento:#2e5e4e">
+  <div class="stage">
+    <a class="ph ph-svg" href="graduacion/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/graduacion-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="graduacion/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/graduacion-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Graduación</p>
+    <h2>Graduación</h2>
+    <p class="es">Festivo y formal</p>
+    <div class="btns">
+      <a class="b p" href="graduacion/demo/fotos/" aria-label="Ver Graduación con fotos">Con fotos</a>
+      <a class="b s" href="graduacion/demo/svg/" aria-label="Ver Graduación solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="otros" style="--fondo:#e3e8f2;--acento:#14213d">
+  <div class="stage">
+    <a class="ph ph-svg" href="corporativo/demo/svg/" tabindex="-1" aria-hidden="true"><img src="previews/corporativo-svg.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+    <a class="ph ph-fotos" href="corporativo/demo/fotos/" tabindex="-1" aria-hidden="true"><img src="previews/corporativo-fotos.webp" width="360" height="646" alt="" decoding="async" loading="lazy"></a>
+  </div>
+  <div class="info">
+    <p class="ev"><span class="dot"></span>Empresa</p>
+    <h2>Evento corporativo</h2>
+    <p class="es">Limpio y profesional</p>
+    <div class="btns">
+      <a class="b p" href="corporativo/demo/fotos/" aria-label="Ver Evento corporativo con fotos">Con fotos</a>
+      <a class="b s" href="corporativo/demo/svg/" aria-label="Ver Evento corporativo solo con ilustración">Solo ilustración</a>
+    </div>
+  </div>
+</article>
+</section>
+<p class="foot">Demos con datos ficticios. Cada invitación se personaliza con tus nombres, fecha, fotos y música.</p>
+</main>
+<a class="wa" href="https://wa.me/51964707261?text=Hola%2C%20me%20interes%C3%B3%20uno%20de%20tus%20dise%C3%B1os%20de%20invitaciones%20digitales%20y%20me%20gustar%C3%ADa%20contactarme%20contigo." target="_blank" rel="noopener noreferrer" aria-label="Contactarme por WhatsApp: me interesó uno de tus diseños"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>¿Te interesó un diseño?<small>Escríbenos por WhatsApp</small></span></a>
+<script>
+(function(){var c=document.querySelectorAll('.chip'),t=document.querySelectorAll('.card');
+c.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f');
+c.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+t.forEach(function(k){k.hidden=!(f==='todas'||k.getAttribute('data-cat')===f)})})})})();
+</script>
+</body></html>

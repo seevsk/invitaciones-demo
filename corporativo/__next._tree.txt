@@ -1,0 +1,6 @@
+:HL["/invitaciones-demo/corporativo/_next/static/chunks/27cv77vv0fmxc.css","style"]
+:HL["/invitaciones-demo/corporativo/_next/static/chunks/1903ab_sbzijf.css","style"]
+:HL["/invitaciones-demo/corporativo/_next/static/media/2b81eeca71e9850c-s.p.3vm0tq4e-zz_5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/invitaciones-demo/corporativo/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"0T372ET4yawLkEYolZiiQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
